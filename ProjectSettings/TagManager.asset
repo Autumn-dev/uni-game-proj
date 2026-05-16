@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Enemy
+  - Key
+  - HitCollider
+  - HitColliderEnemy
+  - Coin
+  - NPC
+  - AudioSource
+  - MapInteract
+  - EnemySpawner
+  - Door
+  - Level0
+  - Level
+  - Hazard
+  - Shop
+  - LevelManager
+  - text
+  - EnemySpawner2
+  - demonLevel
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Floor
+    uniqueID: 2387258493
+    locked: 0
+  - name: Items
+    uniqueID: 1149326717
+    locked: 0
+  - name: Entity
+    uniqueID: 1165607195
+    locked: 0
+  - name: FX
+    uniqueID: 3371679813
+    locked: 0
+  - name: GUI
+    uniqueID: 2392918845
+    locked: 0

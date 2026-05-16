@@ -1,0 +1,268 @@
+fileFormatVersion: 2
+guid: 70a6cb151c970cd49a5ba4c5e8c1d34d
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cat Sprite Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 698a3dd47bd2dbd4fb3b3354aadf4f69
+      internalID: -1159336568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0891e10a9a22eb445bb41a70711ea4a1
+      internalID: 1242998199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b7b907c193bdd34a9dc833ffea4809a
+      internalID: -1804869239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab253971aeab8b84a829d688a5684d63
+      internalID: -995015472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Cat Sprite Sheet_0: -1159336568
+      Cat Sprite Sheet_1: 1242998199
+      Cat Sprite Sheet_10: -159685819
+      Cat Sprite Sheet_11: 1665650111
+      Cat Sprite Sheet_12: -225045091
+      Cat Sprite Sheet_13: 26798442
+      Cat Sprite Sheet_14: -1106490642
+      Cat Sprite Sheet_15: -1217893124
+      Cat Sprite Sheet_16: -1305128418
+      Cat Sprite Sheet_17: -2048358514
+      Cat Sprite Sheet_18: 641913607
+      Cat Sprite Sheet_19: -1562318253
+      Cat Sprite Sheet_2: -1804869239
+      Cat Sprite Sheet_20: 1145429602
+      Cat Sprite Sheet_21: 389099689
+      Cat Sprite Sheet_22: 118531268
+      Cat Sprite Sheet_23: -1328900669
+      Cat Sprite Sheet_24: -895793356
+      Cat Sprite Sheet_25: -1535483978
+      Cat Sprite Sheet_26: 983936626
+      Cat Sprite Sheet_27: -429932989
+      Cat Sprite Sheet_28: -2091369660
+      Cat Sprite Sheet_29: -783100175
+      Cat Sprite Sheet_3: -995015472
+      Cat Sprite Sheet_30: 1321956772
+      Cat Sprite Sheet_31: 1153168426
+      Cat Sprite Sheet_32: 2104782609
+      Cat Sprite Sheet_33: -1377840689
+      Cat Sprite Sheet_34: -1875191046
+      Cat Sprite Sheet_35: -1361782412
+      Cat Sprite Sheet_36: -669348107
+      Cat Sprite Sheet_37: -823136855
+      Cat Sprite Sheet_38: -1225198875
+      Cat Sprite Sheet_39: 183514570
+      Cat Sprite Sheet_4: 1523255033
+      Cat Sprite Sheet_40: -1305112173
+      Cat Sprite Sheet_41: 1266803265
+      Cat Sprite Sheet_42: -495204289
+      Cat Sprite Sheet_43: 1023748057
+      Cat Sprite Sheet_44: -1271840509
+      Cat Sprite Sheet_45: 355045108
+      Cat Sprite Sheet_46: 1709639389
+      Cat Sprite Sheet_47: -886763500
+      Cat Sprite Sheet_48: 1413216721
+      Cat Sprite Sheet_49: 458168875
+      Cat Sprite Sheet_5: 352669173
+      Cat Sprite Sheet_50: 1809243519
+      Cat Sprite Sheet_51: -255935416
+      Cat Sprite Sheet_52: -1786991671
+      Cat Sprite Sheet_53: 1616186478
+      Cat Sprite Sheet_54: -878921347
+      Cat Sprite Sheet_55: 2146063027
+      Cat Sprite Sheet_56: 2095925311
+      Cat Sprite Sheet_6: 483666063
+      Cat Sprite Sheet_7: 1559309466
+      Cat Sprite Sheet_8: -122725089
+      Cat Sprite Sheet_9: 1150544995
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
